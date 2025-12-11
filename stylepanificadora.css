@@ -1,0 +1,180 @@
+:root {
+    --color-primary: #964B00;
+    --color-secondary: #FFC72C;
+    --color-background-light: #FFF8E1;
+    --color-dark: #333333;
+    --color-accent: #C63D0F;
+    --color-footer: #212529;
+
+    --font-heading: 'Georgia', serif;
+}
+
+.bg-navbar {
+    background-color: var(--color-dark);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo-navbar {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    padding: 5px;
+}
+
+.navbar-nav .nav-link {
+    color: var(--color-background-light) !important;
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--color-secondary) !important;
+    border-bottom: 2px solid var(--color-secondary);
+}
+
+.header-hero {
+    background-image: url('Bolo de capa.jpeg'); 
+    background-size: cover;
+    background-position: center;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 1;
+}
+
+.header-hero-content {
+    z-index: 2;
+    color: white;
+}
+
+.text-shadow-gold {
+    text-shadow: 0 4px 6px rgba(0, 0, 0, 0.8), 0 0 10px var(--color-secondary);
+    font-family: var(--font-heading);
+}
+
+.btn-hero-gold {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: var(--color-dark);
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-hero-gold:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: white;
+    transform: scale(1.05);
+}
+
+.bg-background-light {
+    background-color: var(--color-background-light);
+}
+
+.text-primary-color {
+    color: var(--color-primary);
+}
+
+.text-secondary-color {
+    color: var(--color-accent);
+}
+
+.btn-primary-brown {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.btn-primary-brown:hover {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+.about-img {
+    border: 8px solid var(--color-secondary);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.4s;
+}
+
+.about-img:hover {
+    transform: translateY(-5px);
+}
+
+.bg-secondary-color {
+    background-color: var(--color-secondary);
+}
+
+.card-product {
+    background-color: white;
+    padding: 0;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.card-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-product img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    margin-bottom: 0;
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.card-product h3 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-family: var(--font-heading);
+}
+
+.card-product p, .card-product a {
+    padding: 0 15px;
+}
+
+.card-product .btn {
+    margin: 15px auto;
+    width: calc(100% - 30px);
+}
+
+.btn-outline-dark-brown {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+    transition: all 0.3s;
+}
+
+.btn-outline-dark-brown:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.bg-footer {
+    background-color: var(--color-footer);
+}
+
+.text-dark-color {
+    color: var(--color-dark) !important;
+}
